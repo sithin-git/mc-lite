@@ -1,0 +1,13 @@
+{
+  "name": "mc-lite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Modular Minecraft-inspired voxel survival & creative sandbox in Three.js, ready for GitHub Pages",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "build:pages": "node scripts/build.mjs --pages",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

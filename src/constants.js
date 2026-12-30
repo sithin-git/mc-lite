@@ -1,0 +1,236 @@
+export const CHUNK_SIZE = 16;
+export const WORLD_HEIGHT = 128;
+export const SEA_LEVEL = 40;
+export const DAY_DURATION_SECONDS = 600; // 10 minutes full MC day-night cycle
+
+export const GRAVITY = 28;
+export const TERMINAL_VELOCITY = -45;
+export const JUMP_VELOCITY = 8.8;
+export const WALK_SPEED = 4.317;
+export const SPRINT_SPEED = 5.612;
+export const SNEAK_SPEED = 1.8;
+export const FLY_SPEED = 11.5;
+export const FLY_SPRINT_SPEED = 20.0;
+export const SWIM_SPEED = 2.6;
+
+export const PLAYER_HEIGHT = 1.8;
+export const PLAYER_SNEAK_HEIGHT = 1.5;
+export const PLAYER_RADIUS = 0.3;
+export const EYE_HEIGHT = 1.62;
+export const SNEAK_EYE_HEIGHT = 1.32;
+export const REACH_DISTANCE = 5.0;
+
+export const MAX_HEALTH = 20;
+export const MAX_HUNGER = 20;
+export const MAX_OXYGEN = 300; // ticks (~15s at 20 TPS, or 15s in seconds)
+export const MAX_STACK = 64;
+
+export const BLOCK = {
+  AIR: 0,
+  GRASS: 1,
+  DIRT: 2,
+  STONE: 3,
+  COBBLESTONE: 4,
+  BEDROCK: 5,
+  SAND: 6,
+  SANDSTONE: 7,
+  GRAVEL: 8,
+  CLAY: 9,
+  OAK_LOG: 10,
+  OAK_PLANKS: 11,
+  OAK_LEAVES: 12,
+  BIRCH_LOG: 13,
+  BIRCH_PLANKS: 14,
+  BIRCH_LEAVES: 15,
+  SPRUCE_LOG: 16,
+  SPRUCE_PLANKS: 17,
+  SPRUCE_LEAVES: 18,
+  COAL_ORE: 19,
+  IRON_ORE: 20,
+  GOLD_ORE: 21,
+  DIAMOND_ORE: 22,
+  REDSTONE_ORE: 23,
+  GLASS: 24,
+  WATER: 25,
+  LAVA: 26,
+  OBSIDIAN: 27,
+  CRAFTING_TABLE: 28,
+  FURNACE: 29,
+  LIT_FURNACE: 30,
+  CHEST: 31,
+  TORCH: 32,
+  GLOWSTONE: 33,
+  TNT: 34,
+  BRICKS: 35,
+  BOOKSHELF: 36,
+  SNOW: 37,
+  ICE: 38,
+  CACTUS: 39,
+  SUGAR_CANE: 40,
+  TALL_GRASS: 41,
+  POPPY: 42,
+  DANDELION: 43,
+  OAK_SAPLING: 44,
+  FARMLAND: 45,
+  WHEAT_CROP: 46,
+  LADDER: 47,
+  DOOR_BOTTOM: 48,
+  DOOR_TOP: 49,
+  WOOL_WHITE: 50,
+  WOOL_RED: 51,
+  WOOL_BLUE: 52,
+  WOOL_YELLOW: 53,
+  WOOL_GREEN: 54,
+  IRON_BLOCK: 55,
+  GOLD_BLOCK: 56,
+  DIAMOND_BLOCK: 57,
+  COAL_BLOCK: 58,
+  OAK_SLAB: 59,
+  COBBLE_SLAB: 60,
+  DEAD_BUSH: 61,
+  PUMPKIN: 62,
+  JACK_O_LANTERN: 63,
+  MOSSY_COBBLE: 64,
+  BED_FOOT: 65,
+  BED_HEAD: 66,
+  OAK_STAIRS: 67,
+  COBBLE_STAIRS: 68,
+  OAK_FENCE: 69,
+  NETHERRACK: 70,
+  SOUL_SAND: 71,
+  NETHER_QUARTZ_ORE: 72,
+  QUARTZ_BLOCK: 73,
+  NETHER_BRICKS: 74,
+  NETHER_PORTAL: 75,
+};
+
+export const ITEM = {
+  STICK: 128,
+  COAL: 129,
+  IRON_INGOT: 131,
+  GOLD_INGOT: 132,
+  DIAMOND: 133,
+  REDSTONE: 134,
+  FLINT: 135,
+  CLAY_BALL: 136,
+  BRICK: 137,
+  PAPER: 138,
+  BOOK: 139,
+  GUNPOWDER: 140,
+  BONE: 141,
+  ARROW: 142,
+  LEATHER: 143,
+  WHEAT_SEEDS: 144,
+  WHEAT: 145,
+  BREAD: 146,
+  APPLE: 147,
+  RAW_PORKCHOP: 148,
+  COOKED_PORKCHOP: 149,
+  RAW_BEEF: 150,
+  STEAK: 151,
+  ROTTEN_FLESH: 152,
+  FLINT_AND_STEEL: 153,
+  BUCKET: 154,
+  WATER_BUCKET: 155,
+  LAVA_BUCKET: 156,
+  STRING: 157,
+  BOW: 158,
+  OAK_DOOR_ITEM: 159,
+
+  WOOD_PICKAXE: 160,
+  WOOD_AXE: 161,
+  WOOD_SHOVEL: 162,
+  WOOD_SWORD: 163,
+  WOOD_HOE: 164,
+
+  STONE_PICKAXE: 165,
+  STONE_AXE: 166,
+  STONE_SHOVEL: 167,
+  STONE_SWORD: 168,
+  STONE_HOE: 169,
+
+  IRON_PICKAXE: 170,
+  IRON_AXE: 171,
+  IRON_SHOVEL: 172,
+  IRON_SWORD: 173,
+  IRON_HOE: 174,
+
+  DIAMOND_PICKAXE: 175,
+  DIAMOND_AXE: 176,
+  DIAMOND_SHOVEL: 177,
+  DIAMOND_SWORD: 178,
+  DIAMOND_HOE: 179,
+
+  BED_ITEM: 180,
+  BONEMEAL: 181,
+  FEATHER: 182,
+  RAW_CHICKEN: 183,
+  COOKED_CHICKEN: 184,
+  ENDER_PEARL: 185,
+  QUARTZ: 186,
+  SHEARS: 187,
+
+  LEATHER_HELMET: 190,
+  LEATHER_CHESTPLATE: 191,
+  LEATHER_LEGGINGS: 192,
+  LEATHER_BOOTS: 193,
+
+  IRON_HELMET: 194,
+  IRON_CHESTPLATE: 195,
+  IRON_LEGGINGS: 196,
+  IRON_BOOTS: 197,
+
+  DIAMOND_HELMET: 198,
+  DIAMOND_CHESTPLATE: 199,
+  DIAMOND_LEGGINGS: 200,
+  DIAMOND_BOOTS: 201,
+};
+
+export const ARMOR_SLOT = {
+  HELMET: 0,
+  CHESTPLATE: 1,
+  LEGGINGS: 2,
+  BOOTS: 3,
+};
+
+export const TOOL_TYPE = {
+  NONE: "none",
+  PICKAXE: "pickaxe",
+  AXE: "axe",
+  SHOVEL: "shovel",
+  SWORD: "sword",
+  HOE: "hoe",
+  FLINT_AND_STEEL: "flint_and_steel",
+  SHEARS: "shears",
+  BOW: "bow",
+};
+
+export const TIER = {
+  HAND: 0,
+  WOOD: 1,
+  STONE: 2,
+  IRON: 3,
+  DIAMOND: 4,
+};
+
+export const BIOME = {
+  PLAINS: 0,
+  FOREST: 1,
+  BIRCH_FOREST: 2,
+  DESERT: 3,
+  TAIGA: 4,
+  SNOWY_MOUNTAINS: 5,
+  OCEAN: 6,
+  SWAMP: 7,
+};
+
+export const BIOME_NAMES = {
+  [BIOME.PLAINS]: "Plains",
+  [BIOME.FOREST]: "Oak Forest",
+  [BIOME.BIRCH_FOREST]: "Birch Forest",
+  [BIOME.DESERT]: "Desert",
+  [BIOME.TAIGA]: "Taiga",
+  [BIOME.SNOWY_MOUNTAINS]: "Snowy Peaks",
+  [BIOME.OCEAN]: "Ocean",
+  [BIOME.SWAMP]: "Swamp",
+};
